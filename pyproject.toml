@@ -1,0 +1,10 @@
+[build-system]
+requires=['setuptools']
+build-backend='setuptools.build_meta'
+[project]
+name='mark_pull_request_as_e2957'
+version='0.1.0'
+py-modules=['mark_pull_request_as_e2957']
+dependencies=[]
+[tool.setuptools]
+py-modules=['mark_pull_request_as_e2957']
